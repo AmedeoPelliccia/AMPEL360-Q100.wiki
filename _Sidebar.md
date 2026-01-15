@@ -1,1 +1,1 @@
-[ATA-00-00](github.com/amedeopelliccia/ampel360-bwb/OPT-IN_FRAMEWORK/O-ORGGANIZATIOMS/ATA-00/)
+[ATA-00-00](https://github.com/AmedeoPelliccia/AMPEL360-Q100/blob/main/OPT-IN_FRAMEWORK/O-ORGANIZATIONS/ATA_00-GENERAL/ATA-00-general/00-00-general/README.md/)
